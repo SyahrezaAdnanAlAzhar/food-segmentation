@@ -1,0 +1,2 @@
+model_name,nasi,ayam_goreng,rendang,sayur_kangkung,sayursop,telur_dadar,mIoU_Foreground_Overall
+deeplabv3_resnet50_final,0.939549,0.919425,0.914999,0.944817,0.961636,0.950604,0.938505
